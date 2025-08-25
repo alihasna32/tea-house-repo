@@ -1,0 +1,28 @@
+/* body */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+.manrope_font{
+    font-family: "Manrope", sans-serif;
+}
+/* shared styles */
+.displayflex-items{
+    display: flex;
+}
+
+.dark1{
+    color: #1C1C1C;
+}
+
+.dark2{
+    color: #777777;
+}
+
+.dark3{
+    color: #FFFFFF;
+}
+
+.orange{
+    color: #ff660e;
+}
+
+
